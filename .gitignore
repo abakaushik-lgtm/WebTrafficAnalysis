@@ -1,0 +1,21 @@
+# Virtual environment
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/*.db
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/src/App.css
+
+# System files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local data files
+*.csv
+*.xlsx
